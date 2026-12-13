@@ -16,7 +16,7 @@ const base = process.argv[2] || "http://127.0.0.1:4137/";
     });
     await page.goto(base, { waitUntil: "networkidle" });
     await page.evaluate(() => document.fonts.ready);
-    await page.addScriptTag({ path: require.resolve("axe-core/axe.min.js") });
+    await page.evaluate(require("axe-core").source);
     for (const [width, height] of [
       [320, 568],
       [360, 740],
