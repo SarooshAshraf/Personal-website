@@ -44,8 +44,9 @@ const base = process.argv[2] || "http://127.0.0.1:4137/";
           document.querySelector(sel).getBoundingClientRect();
         return [
           document.documentElement.scrollWidth <= innerWidth,
-          box("h1").bottom <= box(".intro p").top + 1 ||
-            box(".intro p").left >= box("h1").right - 1,
+          !document.querySelector(".intro p"),
+          box("h1").bottom <= box(".actions").top + 1 ||
+            box(".actions").left >= box("h1").right - 1,
           !!document.querySelector(".photo img").naturalWidth,
           box(".art").left >= 0,
           box(".art").right <= innerWidth + 1,

@@ -241,13 +241,6 @@ h1 span,
 h2 span {
   color: var(--red);
 }
-.intro p {
-  max-width: 23em;
-  font-size: clamp(17px, 1.42vw, 25px);
-  line-height: 1.5;
-  letter-spacing: -0.025em;
-  color: #474742;
-}
 .actions {
   gap: 2em;
   margin-top: clamp(24px, 4vh, 58px);
@@ -647,10 +640,7 @@ footer {
   h1 {
     font-size: 15vw;
     margin: 0;
-    grid-row: 2/4;
-  }
-  .intro p {
-    font-size: 2.35vw;
+    grid-row: 2;
   }
   .actions {
     margin: 0;
@@ -726,10 +716,6 @@ footer {
   h1 {
     font-size: min(25.1vw, 149px);
     margin: 20px 0;
-  }
-  .intro p {
-    font-size: 17px;
-    max-width: 27em;
   }
   .actions {
     gap: 24px;
